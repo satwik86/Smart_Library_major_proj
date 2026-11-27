@@ -1,0 +1,20 @@
+Content Model Trained: {"status":"trained","numBooks":3674}
+Collaborative Model Trained: {"status":"trained","numInteractions":2855,"numUsers":31,"metrics":{"status":"trained","lastTrained":"2026-09-20T18:20:35.545588","k":10,"precisionAtK":0.6741935483870969,"recallAtK":0.9619595458305136,"f1AtK":0.7927704588285387,"contentModelTrained":true,"collaborativeModelTrained":true,"numBooks":3674,"numUsers":31}}
+Logged in as: Demo Fantasy Fans 1 (Role: STUDENT)
+Top Recommendations for fantasy_demo_1:
+- Tik-Tok of Oz (Score: 0.500) [Reason: Users with similar tastes liked this (Hybrid)]
+- The Wind in the Willows (Score: 0.380) [Reason: Users with similar tastes liked this (Hybrid)]
+- Rinkitink in Oz (Score: 0.249) [Reason: Users with similar tastes liked this (Hybrid)]
+Search result: The Magic School Bus on the Ocean Floor
+ML Metrics: {
+  "status": "trained",
+  "lastTrained": "2026-09-20T18:20:35.545588",
+  "k": 10,
+  "precisionAtK": 0.6741935483870969,
+  "recallAtK": 0.9619595458305136,
+  "f1AtK": 0.7927704588285387,
+  "contentModelTrained": true,
+  "collaborativeModelTrained": true,
+  "numBooks": 3674,
+  "numUsers": 31
+}

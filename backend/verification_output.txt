@@ -1,0 +1,22 @@
+Content Model Trained: {"status":"trained","model":"LightFM Hybrid (WARP Matrix Factorization)","numUsers":48,"numBooks":24,"numInteractions":240,"loss":"WARP","metrics":{"status":"trained","model":"LightFM Hybrid","lastTrained":"2026-11-24T00:36:48.584879","k":10,"precisionAtK":0,"recallAtK":0,"f1AtK":0,"contentModelTrained":true,"collaborativeModelTrained":true,"numBooks":24,"numUsers":48,"lossFunction":"WARP (Weighted Approximate-Rank Pairwise)"}}
+Collaborative Model Trained: {"status":"trained","model":"LightFM Hybrid (WARP Matrix Factorization)","numUsers":48,"numBooks":24,"numInteractions":240,"loss":"WARP","metrics":{"status":"trained","model":"LightFM Hybrid","lastTrained":"2026-11-24T00:36:48.696750","k":10,"precisionAtK":0,"recallAtK":0,"f1AtK":0,"contentModelTrained":true,"collaborativeModelTrained":true,"numBooks":24,"numUsers":48,"lossFunction":"WARP (Weighted Approximate-Rank Pairwise)"}}
+Logged in as: Demo Fantasy Fans 1 (Role: USER)
+Top Recommendations for fantasy_demo_1:
+- The Time Machine (Score: 0.029) [Reason: Recommended based on your reading patterns & favorite genres (LightFM Hybrid)]
+- Jane Eyre: An Autobiography (Score: -0.004) [Reason: Recommended based on your reading patterns & favorite genres (LightFM Hybrid)]
+- The Odyssey (Score: -0.057) [Reason: Recommended based on your reading patterns & favorite genres (LightFM Hybrid)]
+Search result: None found
+ML Metrics: {
+  "status": "trained",
+  "model": "LightFM Hybrid",
+  "lastTrained": "2026-11-24T00:36:48.696750",
+  "k": 10,
+  "precisionAtK": 0,
+  "recallAtK": 0,
+  "f1AtK": 0,
+  "contentModelTrained": true,
+  "collaborativeModelTrained": true,
+  "numBooks": 24,
+  "numUsers": 48,
+  "lossFunction": "WARP (Weighted Approximate-Rank Pairwise)"
+}
